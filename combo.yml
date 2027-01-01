@@ -1,0 +1,5 @@
+# Generated from the combos section of randomcontainers/yosys package.yml by randomcontainers/ci.
+# Do not edit; change package.yml in randomcontainers/yosys instead.
+name: yosys-iverilog
+owner: yosys
+with: [iverilog]
